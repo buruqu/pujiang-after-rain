@@ -1,0 +1,128 @@
+﻿沿街看上海 · 浦江入夜
+
+从南京东路到黄浦江
+网页版 / 电脑键鼠体验
+
+这是一座可走动的三维街区，结合了不同时间的街景记录。建筑轮廓、距离、商铺、展陈与活动经过取舍，部分室内为创作补全。请勿用于现实导航。作品与实景店铺无隶属关系。
+
+场景与互动
+使用本项目的 Blender 小样、分区几何、灯光与碰撞信息生成。南京东路主屏将 8 幅本项目制作的 BanG Dream! 同人海报与 8 幅上海主题插画交替播放，每 30 秒一幅。正门和东侧竖幕使用配套画幅。其余灯箱沿用上海主题。角色与组合名称归原权利人所有。这是个人创作的街景体验。
+馆内插画与玩具来自“潮汐邮局”系列。江灯引、夜航变奏和擒纵曲为本项目合成配乐。
+游戏进度和按键偏好仅保存在浏览器中。更换设备或清除浏览器数据后，记录可能消失。
+
+地图与尺度
+© OpenStreetMap contributors · Open Database License 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+本作品内基于开放街图整理的街道路网、建筑轮廓、街区定位与渡运线数据均随场景按 ODbL 1.0 提供。街道有艺术压缩，坐标及楼层经过调整。
+
+技术参考
+青葉坂 · 从山里去看海　https://subtlemaple.github.io/aobazaka-world/
+Edinburgh Through the Lens　https://github.com/w1379/Edinburgh-Through-the-Lens
+Gensokyo-3D　https://github.com/Chaotic-Pendulum/Gensokyo-3D
+参考独立场景的拼接、实景复拍、分区和交互组织方法。三者的场景、代码、音乐均未随本项目发布。
+
+Three.js 及渲染素材
+
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+
+下列 17 组纹理及一张 HDR 环境光取自 Poly Haven，按 CC0 提供。
+https://polyhaven.com/license
+大理石与木材用于室内和家具，屋瓦、旧砖、水泥、石材和沥青用于建筑与路面。天空改变了旋转和色调。
+Office bays 窗格和店内标签是场景制作素材。街上报刊名、唱片、店铺名和里弄名包含创作内容。
+
+01　Asphalt 03
+Dario Barresi (processing)　·　Charlotte Baglioni (photography)
+https://polyhaven.com/a/asphalt_03
+
+02　Asphalt 05
+Amal Kumar
+https://polyhaven.com/a/asphalt_05
+
+03　Brushed Concrete 03
+Amal Kumar
+https://polyhaven.com/a/brushed_concrete_03
+
+04　Concrete Pavement 02
+Charlotte Baglioni
+https://polyhaven.com/a/concrete_pavement_02
+
+05　Fine Grained Wood
+Rob Tuytel
+https://polyhaven.com/a/fine_grained_wood
+
+06　Granite Wall
+Dimitrios Savva
+https://polyhaven.com/a/granite_wall
+
+07　Grey Plaster 02
+Rob Tuytel
+https://polyhaven.com/a/grey_plaster_02
+
+08　Grey Roof Tiles 02
+Rob Tuytel
+https://polyhaven.com/a/grey_roof_tiles_02
+
+09　Marble 01
+Rob Tuytel
+https://polyhaven.com/a/marble_01
+
+10　Oak Wood Planks
+Dimitrios Savva
+https://polyhaven.com/a/oak_wood_planks
+
+11　Painted Concrete
+Dario Barresi (Processing)　·　Dimitrios Savva (Photography)
+https://polyhaven.com/a/painted_concrete
+
+12　Pavement 03
+Dario Barresi (Processing)　·　Charlotte Baglioni (Photography)
+https://polyhaven.com/a/pavement_03
+
+13　Plaster Stone Wall 02
+Charlotte Baglioni
+https://polyhaven.com/a/plaster_stone_wall_02
+
+14　Red Brick 03
+Rob Tuytel
+https://polyhaven.com/a/red_brick_03
+
+15　White Sandstone Blocks 02
+Rob Tuytel
+https://polyhaven.com/a/white_sandstone_blocks_02
+
+16　Worn Brick Wall
+Amal Kumar
+https://polyhaven.com/a/worn_brick_wall
+
+17　Granite Tile 02
+Charlotte Baglioni
+https://polyhaven.com/a/granite_tile_02
+
+18　Belfast Sunset (Pure Sky)
+Greg Zaal (Processing)　·　Dimitrios Savva (Photography)　·　Jarod Guest (Sky edits)
+https://polyhaven.com/a/belfast_sunset_puresky
+
