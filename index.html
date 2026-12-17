@@ -599,7 +599,7 @@ version 0.8.2
  chosen=query.get('speed')||chosen
  if(!Object.hasOwn(label,chosen))chosen='auto'
  quality.value=chosen
- const code="walk-68f70c7e3338ae6a.js",book="districts-8408ae53b8b07bb8.js"
+ const code="walk-26a757a5cce44e3b.js",book="districts-8408ae53b8b07bb8.js"
  let launched=false
  function retry(msg,hint){
   const page=$('splash')
@@ -618,7 +618,7 @@ version 0.8.2
  function notHere(){retry('暂时读不到街景',location.protocol==='file:'?'请用分享链接打开电脑版。':'请检查连接后重试。')}
  const script=(url,ok)=>{
   const t=document.createElement('script');t.src=url;t.async=true
-  t.integrity='sha256-'+(url===book?'hAiuU7iwe7iMInUPRt3dMrWafJU8aoC+CIJikPqXP0c=':'aPcMfjM4rmorf3VIC/lTqcQepScaB0PtsRiQ3a/DXXM=')
+  t.integrity='sha256-'+(url===book?'hAiuU7iwe7iMInUPRt3dMrWafJU8aoC+CIJikPqXP0c=':'JqdXpczkTjs3d0A0DyjmWMT0Rjgck7KzszjnzbaR+NM=')
   t.onerror=notHere;t.onload=ok;document.head.appendChild(t)
  }
  function start(act){
@@ -640,7 +640,7 @@ version 0.8.2
   },{once:true})
   const preload=document.createElement('link')
   preload.rel='preload';preload.as='script';preload.href=code
-  preload.integrity='sha256-aPcMfjM4rmorf3VIC/lTqcQepScaB0PtsRiQ3a/DXXM='
+  preload.integrity='sha256-JqdXpczkTjs3d0A0DyjmWMT0Rjgck7KzszjnzbaR+NM='
   document.head.appendChild(preload)
   script(book,()=>{if(window.PJBooks)script(code,()=>{});else notHere()})
  }
@@ -667,12 +667,16 @@ version 0.8.2
   label.textContent='本机预览'
   share.querySelector('svg').style.display='none'
  }
- const home=new URL('./?front=wall',location.href).href
+ const home=location.hostname==='pujiang-after-rain.jyh14557226941.chatgpt.site'
+  ?'https://buruqu.github.io/pujiang-after-rain/?front=wall':new URL('./?front=wall',location.href).href
+ const focusStart=()=>{if(!$('arrival').hidden&&!stage.hidden)$('entryStart').focus({preventScroll:true})}
+ manual.addEventListener('close',focusStart)
  share.onclick=async()=>{
   clearTimeout(timer)
   try{
    await navigator.clipboard.writeText(home)
    label.textContent='链接已复制'
+   if(document.activeElement===share)focusStart()
    timer=setTimeout(()=>{label.textContent='复制试玩链接'},2300)
   }catch{
    const input=$('shareUrl')
