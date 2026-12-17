@@ -599,7 +599,7 @@ version 0.8.2
  chosen=query.get('speed')||chosen
  if(!Object.hasOwn(label,chosen))chosen='auto'
  quality.value=chosen
- const code="walk-db176c8c6619fcbf.js",book="districts-8408ae53b8b07bb8.js"
+ const code="walk-68f70c7e3338ae6a.js",book="districts-8408ae53b8b07bb8.js"
  let launched=false
  function retry(msg,hint){
   const page=$('splash')
@@ -618,7 +618,7 @@ version 0.8.2
  function notHere(){retry('暂时读不到街景',location.protocol==='file:'?'请用分享链接打开电脑版。':'请检查连接后重试。')}
  const script=(url,ok)=>{
   const t=document.createElement('script');t.src=url;t.async=true
-  t.integrity='sha256-'+(url===book?'hAiuU7iwe7iMInUPRt3dMrWafJU8aoC+CIJikPqXP0c=':'2xdsjGYZ/L+GnjP39JxXpvuMxEDlw9wJo9XOg2UNtIc=')
+  t.integrity='sha256-'+(url===book?'hAiuU7iwe7iMInUPRt3dMrWafJU8aoC+CIJikPqXP0c=':'aPcMfjM4rmorf3VIC/lTqcQepScaB0PtsRiQ3a/DXXM=')
   t.onerror=notHere;t.onload=ok;document.head.appendChild(t)
  }
  function start(act){
@@ -640,7 +640,7 @@ version 0.8.2
   },{once:true})
   const preload=document.createElement('link')
   preload.rel='preload';preload.as='script';preload.href=code
-  preload.integrity='sha256-2xdsjGYZ/L+GnjP39JxXpvuMxEDlw9wJo9XOg2UNtIc='
+  preload.integrity='sha256-aPcMfjM4rmorf3VIC/lTqcQepScaB0PtsRiQ3a/DXXM='
   document.head.appendChild(preload)
   script(book,()=>{if(window.PJBooks)script(code,()=>{});else notHere()})
  }
