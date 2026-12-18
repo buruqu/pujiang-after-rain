@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>五楼选品册 · 沿街看上海</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="catalog-8b470ecbf7fb629c.css" integrity="sha256-i0cOy/f7YpyOq3f0H37u5EfJ9zn5HrG9SVqRDDWROB0=">
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="漫游入口">
+  <a class="home" href="../"><span>沪</span>沿街看上海</a>
+  <a class="street" href="../?front=wall">南京东路 340 号</a>
+  <a class="enter" href="../?at=endcap">进店逛逛 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+ </nav>
+</header>
+<main class="wrap">
+ <div class="mast">
+  <div><div class="folio">百联 ZX <i></i> 5F <i></i> 上海</div>
+  <h1>五楼选品册</h1>
+  <p>点一件，走到它的货架前。按 <kbd>X</kbd> 拿起，<kbd>E</kbd> 入篮，<kbd>回车</kbd> 去收银台。</p></div>
+  <div class="lookup">
+   <div class="field"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input id="find" type="search" aria-label="按名称、品类或编号查找" maxlength="36" placeholder="找商品、品类或编号" autocomplete="off">
+    <button type="button" id="erase" hidden aria-label="清除搜索">×</button>
+   </div>
+   <small>原创样品 · 仅供模拟试购，不收取费用</small>
+  </div>
+ </div>
+ <div class="tools">
+  <div id="families" role="group" aria-label="商品分类"></div>
+  <div class="turn">
+   <output id="count" aria-live="polite"></output>
+   <div class="pages" id="pages">
+    <button type="button" id="before" aria-label="上一页"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <span id="current"></span>
+    <button type="button" id="next" aria-label="下一页"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+   </div>
+  </div>
+ </div>
+ <section id="shelf" aria-label="点击商品，进入三维货架"></section>
+ <div id="empty" hidden><h2>没找到这件商品</h2><button type="button" id="reset">查看全部商品</button></div>
+ <noscript>请启用 JavaScript 或<a href="../">回到街口</a>。</noscript>
+ <footer>
+  <span>浦江入夜 <i></i> 五楼特展</span>
+  <a href="../?at=register">去 02 号收银台 ↗</a>
+  <a href="../credits.html">制作与署名</a>
+ </footer>
+</main>
+<template id="sample">
+ <a class="item">
+  <div class="paper"><div class="swatch"></div><span class="go" aria-hidden="true">↗</span></div>
+  <div class="detail"><span class="kind"></span><span class="number"></span></div>
+  <div class="title"><strong></strong><span class="price"></span></div>
+ </a>
+</template>
+<script id="goods" type="application/json">[
+  {"no":0,"key":"doll-0","label":"手办","title":"小海鹦","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":1,"key":"doll-1","label":"手办","title":"垂耳兔","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":2,"key":"doll-2","label":"手办","title":"荷叶露珠","c":"doll","scale":1.75,"sign":"人气推荐","price":98},
+  {"no":3,"key":"doll-3","label":"手办","title":"雨衣熊猫","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":4,"key":"doll-4","label":"手办","title":"潜水艇","c":"doll","scale":1.75,"sign":"人气推荐","price":98},
+  {"no":5,"key":"doll-5","label":"手办","title":"紫罗兰鼠","c":"doll","scale":1.75,"sign":"人气推荐","price":98},
+  {"no":6,"key":"doll-6","label":"手办","title":"围巾海豹","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":7,"key":"doll-7","label":"手办","title":"三花邮差","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":8,"key":"doll-8","label":"手办","title":"飞行小鸡","c":"doll","scale":1.75,"sign":"城市邮局","price":98},
+  {"no":9,"key":"window-0","label":"礼物盒","title":"小海鹦","c":"window","scale":1.35,"sign":"迷你手办","price":69},
+  {"no":10,"key":"window-1","label":"礼物盒","title":"垂耳兔","c":"window","scale":1.35,"sign":"迷你手办","price":69},
+  {"no":11,"key":"window-2","label":"礼物盒","title":"荷叶露珠","c":"window","scale":1.35,"sign":"礼物商店","price":69},
+  {"no":12,"key":"window-3","label":"礼物盒","title":"雨衣熊猫","c":"window","scale":1.35,"sign":"礼物商店","price":69},
+  {"no":13,"key":"window-4","label":"礼物盒","title":"潜水艇","c":"window","scale":1.35,"sign":"礼物商店","price":69},
+  {"no":14,"key":"window-5","label":"礼物盒","title":"紫罗兰鼠","c":"window","scale":1.35,"sign":"迷你手办","price":69},
+  {"no":15,"key":"window-6","label":"礼物盒","title":"围巾海豹","c":"window","scale":1.35,"sign":"插画小卡","price":69},
+  {"no":16,"key":"window-7","label":"礼物盒","title":"三花邮差","c":"window","scale":1.35,"sign":"礼物商店","price":69},
+  {"no":17,"key":"window-8","label":"礼物盒","title":"飞行小鸡","c":"window","scale":1.35,"sign":"礼物商店","price":69},
+  {"no":18,"key":"blind-0","label":"盲盒","title":"小海鹦","c":"blind","scale":1.64,"sign":"迷你手办","price":39},
+  {"no":19,"key":"blind-1","label":"盲盒","title":"垂耳兔","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":20,"key":"blind-2","label":"盲盒","title":"荷叶露珠","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":21,"key":"blind-3","label":"盲盒","title":"雨衣熊猫","c":"blind","scale":1.64,"sign":"城市邮局","price":39},
+  {"no":22,"key":"blind-4","label":"盲盒","title":"潜水艇","c":"blind","scale":1.64,"sign":"城市邮局","price":39},
+  {"no":23,"key":"blind-5","label":"盲盒","title":"紫罗兰鼠","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":24,"key":"blind-6","label":"盲盒","title":"围巾海豹","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":25,"key":"blind-7","label":"盲盒","title":"三花邮差","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":26,"key":"blind-8","label":"盲盒","title":"飞行小鸡","c":"blind","scale":1.64,"sign":"盲盒小队","price":39},
+  {"no":27,"key":"stand-0","label":"立牌","title":"夜行电车","c":"stand","scale":1.39,"sign":"收藏徽章","price":56},
+  {"no":28,"key":"stand-1","label":"立牌","title":"伞下协奏","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":29,"key":"stand-2","label":"立牌","title":"雾都来信","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":30,"key":"stand-3","label":"立牌","title":"越过零点","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":31,"key":"stand-4","label":"立牌","title":"玉兰来客","c":"stand","scale":1.39,"sign":"音乐与唱片","price":56},
+  {"no":32,"key":"stand-5","label":"立牌","title":"金鱼手帖","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":33,"key":"stand-6","label":"立牌","title":"花间来信","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":34,"key":"stand-7","label":"立牌","title":"蝶之庭","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":35,"key":"stand-8","label":"立牌","title":"轨道日记","c":"stand","scale":1.39,"sign":"乐团周边","price":56},
+  {"no":36,"key":"stand-9","label":"立牌","title":"修理小队","c":"stand","scale":1.39,"sign":"音乐与唱片","price":56},
+  {"no":37,"key":"stand-10","label":"立牌","title":"星图少年","c":"stand","scale":1.39,"sign":"音乐与唱片","price":56},
+  {"no":38,"key":"stand-11","label":"立牌","title":"鲸鱼来信","c":"stand","scale":1.39,"sign":"透明立牌","price":56},
+  {"no":39,"key":"charm-0","label":"挂件","title":"夜行电车","c":"charm","scale":1.54,"sign":"透明立牌","price":32},
+  {"no":40,"key":"charm-1","label":"挂件","title":"伞下协奏","c":"charm","scale":1.54,"sign":"透明立牌","price":32},
+  {"no":41,"key":"charm-2","label":"挂件","title":"雾都来信","c":"charm","scale":1.54,"sign":"透明立牌","price":32},
+  {"no":42,"key":"charm-3","label":"挂件","title":"越过零点","c":"charm","scale":1.54,"sign":"限定特典","price":32},
+  {"no":43,"key":"charm-4","label":"挂件","title":"玉兰来客","c":"charm","scale":1.54,"sign":"限定特典","price":32},
+  {"no":44,"key":"charm-5","label":"挂件","title":"金鱼手帖","c":"charm","scale":1.54,"sign":"亚克力挂件","price":32},
+  {"no":45,"key":"charm-6","label":"挂件","title":"花间来信","c":"charm","scale":1.54,"sign":"限定特典","price":32},
+  {"no":46,"key":"charm-7","label":"挂件","title":"蝶之庭","c":"charm","scale":1.54,"sign":"透明立牌","price":32},
+  {"no":47,"key":"charm-8","label":"挂件","title":"轨道日记","c":"charm","scale":1.54,"sign":"透明立牌","price":32},
+  {"no":48,"key":"charm-9","label":"挂件","title":"修理小队","c":"charm","scale":1.54,"sign":"限定特典","price":32},
+  {"no":49,"key":"charm-10","label":"挂件","title":"星图少年","c":"charm","scale":1.54,"sign":"亚克力挂件","price":32},
+  {"no":50,"key":"charm-11","label":"挂件","title":"鲸鱼来信","c":"charm","scale":1.54,"sign":"亚克力挂件","price":32},
+  {"no":51,"key":"pin-0","label":"徽章","title":"夜行电车","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":52,"key":"pin-1","label":"徽章","title":"伞下协奏","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":53,"key":"pin-2","label":"徽章","title":"雾都来信","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":54,"key":"pin-3","label":"徽章","title":"越过零点","c":"pin","scale":1.91,"sign":"收藏徽章","price":19},
+  {"no":55,"key":"pin-4","label":"徽章","title":"玉兰来客","c":"pin","scale":1.91,"sign":"亚克力挂件","price":19},
+  {"no":56,"key":"pin-5","label":"徽章","title":"金鱼手帖","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":57,"key":"pin-6","label":"徽章","title":"花间来信","c":"pin","scale":1.91,"sign":"亚克力挂件","price":19},
+  {"no":58,"key":"pin-7","label":"徽章","title":"蝶之庭","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":59,"key":"pin-8","label":"徽章","title":"轨道日记","c":"pin","scale":1.91,"sign":"乐团周边","price":19},
+  {"no":60,"key":"pin-9","label":"徽章","title":"修理小队","c":"pin","scale":1.91,"sign":"亚克力挂件","price":19},
+  {"no":61,"key":"pin-10","label":"徽章","title":"星图少年","c":"pin","scale":1.91,"sign":"乐团周边","price":19},
+  {"no":62,"key":"pin-11","label":"徽章","title":"鲸鱼来信","c":"pin","scale":1.91,"sign":"音乐与唱片","price":19},
+  {"no":63,"key":"set-0","label":"徽章组","title":"小海鹦","c":"set","scale":1.21,"sign":"新刊到着","price":45},
+  {"no":64,"key":"set-1","label":"徽章组","title":"垂耳兔","c":"set","scale":1.21,"sign":"新刊到着","price":45},
+  {"no":65,"key":"set-2","label":"徽章组","title":"荷叶露珠","c":"set","scale":1.21,"sign":"新刊到着","price":45},
+  {"no":66,"key":"set-3","label":"徽章组","title":"雨衣熊猫","c":"set","scale":1.21,"sign":"收藏徽章","price":45},
+  {"no":67,"key":"set-4","label":"徽章组","title":"潜水艇","c":"set","scale":1.21,"sign":"收藏徽章","price":45},
+  {"no":68,"key":"set-5","label":"徽章组","title":"紫罗兰鼠","c":"set","scale":1.21,"sign":"收藏徽章","price":45},
+  {"no":69,"key":"set-6","label":"徽章组","title":"围巾海豹","c":"set","scale":1.21,"sign":"新刊到着","price":45},
+  {"no":70,"key":"set-7","label":"徽章组","title":"三花邮差","c":"set","scale":1.21,"sign":"收藏徽章","price":45},
+  {"no":71,"key":"set-8","label":"徽章组","title":"飞行小鸡","c":"set","scale":1.21,"sign":"亚克力挂件","price":45},
+  {"no":72,"key":"disc-0","label":"唱片","title":"夜行电车","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":73,"key":"disc-1","label":"唱片","title":"伞下协奏","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":74,"key":"disc-2","label":"唱片","title":"雾都来信","c":"disc","scale":1.77,"sign":"音乐与唱片","price":79},
+  {"no":75,"key":"disc-3","label":"唱片","title":"越过零点","c":"disc","scale":1.77,"sign":"音乐与唱片","price":79},
+  {"no":76,"key":"disc-4","label":"唱片","title":"玉兰来客","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":77,"key":"disc-5","label":"唱片","title":"金鱼手帖","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":78,"key":"disc-6","label":"唱片","title":"花间来信","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":79,"key":"disc-7","label":"唱片","title":"蝶之庭","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":80,"key":"disc-8","label":"唱片","title":"轨道日记","c":"disc","scale":1.77,"sign":"限定特典","price":79},
+  {"no":81,"key":"disc-9","label":"唱片","title":"修理小队","c":"disc","scale":1.77,"sign":"音乐与唱片","price":79},
+  {"no":82,"key":"disc-10","label":"唱片","title":"星图少年","c":"disc","scale":1.77,"sign":"乐团周边","price":79},
+  {"no":83,"key":"disc-11","label":"唱片","title":"鲸鱼来信","c":"disc","scale":1.77,"sign":"限定特典","price":79},
+  {"no":84,"key":"book-0","label":"绘本","title":"夜行电车","c":"book","scale":1.24,"sign":"新刊到着","price":48},
+  {"no":85,"key":"book-1","label":"绘本","title":"伞下协奏","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":86,"key":"book-2","label":"绘本","title":"雾都来信","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":87,"key":"book-3","label":"绘本","title":"越过零点","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":88,"key":"book-4","label":"绘本","title":"玉兰来客","c":"book","scale":1.24,"sign":"乐团周边","price":48},
+  {"no":89,"key":"book-5","label":"绘本","title":"金鱼手帖","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":90,"key":"book-6","label":"绘本","title":"花间来信","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":91,"key":"book-7","label":"绘本","title":"蝶之庭","c":"book","scale":1.24,"sign":"新刊到着","price":48},
+  {"no":92,"key":"book-8","label":"绘本","title":"轨道日记","c":"book","scale":1.24,"sign":"新刊到着","price":48},
+  {"no":93,"key":"book-9","label":"绘本","title":"修理小队","c":"book","scale":1.24,"sign":"音乐与唱片","price":48},
+  {"no":94,"key":"book-10","label":"绘本","title":"星图少年","c":"book","scale":1.24,"sign":"新刊到着","price":48},
+  {"no":95,"key":"book-11","label":"绘本","title":"鲸鱼来信","c":"book","scale":1.24,"sign":"新刊到着","price":48},
+  {"no":96,"key":"album-0","label":"画集","title":"交响","c":"album","scale":1.015,"sign":"乐团周边","price":89},
+  {"no":97,"key":"album-1","label":"画集","title":"林间","c":"album","scale":1.015,"sign":"乐团周边","price":89},
+  {"no":98,"key":"album-2","label":"画集","title":"雨季","c":"album","scale":1.015,"sign":"乐团周边","price":89},
+  {"no":99,"key":"album-3","label":"画集","title":"发条","c":"album","scale":1.015,"sign":"画集与绘本","price":89},
+  {"no":100,"key":"album-4","label":"画集","title":"星际","c":"album","scale":1.015,"sign":"画集与绘本","price":89},
+  {"no":101,"key":"album-5","label":"画集","title":"月下","c":"album","scale":1.015,"sign":"新刊到着","price":89},
+  {"no":102,"key":"spine-0","label":"文库","title":"夜行电车","c":"spine","scale":1.2,"sign":"画集与绘本","price":48},
+  {"no":103,"key":"spine-1","label":"文库","title":"伞下协奏","c":"spine","scale":1.2,"sign":"画集与绘本","price":48},
+  {"no":104,"key":"spine-2","label":"文库","title":"雾都来信","c":"spine","scale":1.2,"sign":"限定特典","price":48},
+  {"no":105,"key":"spine-3","label":"文库","title":"越过零点","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":106,"key":"spine-4","label":"文库","title":"玉兰来客","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":107,"key":"spine-5","label":"文库","title":"金鱼手帖","c":"spine","scale":1.2,"sign":"画集与绘本","price":48},
+  {"no":108,"key":"spine-6","label":"文库","title":"花间来信","c":"spine","scale":1.2,"sign":"画集与绘本","price":48},
+  {"no":109,"key":"spine-7","label":"文库","title":"蝶之庭","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":110,"key":"spine-8","label":"文库","title":"轨道日记","c":"spine","scale":1.2,"sign":"限定特典","price":48},
+  {"no":111,"key":"spine-9","label":"文库","title":"修理小队","c":"spine","scale":1.2,"sign":"画集与绘本","price":48},
+  {"no":112,"key":"spine-10","label":"文库","title":"星图少年","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":113,"key":"spine-11","label":"文库","title":"鲸鱼来信","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":114,"key":"spine-12","label":"文库","title":"风的邮局","c":"spine","scale":1.2,"sign":"限定特典","price":48},
+  {"no":115,"key":"spine-13","label":"文库","title":"海上信使","c":"spine","scale":1.2,"sign":"限定特典","price":48},
+  {"no":116,"key":"spine-14","label":"文库","title":"城市巡游","c":"spine","scale":1.2,"sign":"新刊到着","price":48},
+  {"no":117,"key":"spine-15","label":"文库","title":"冬夜唱片","c":"spine","scale":1.2,"sign":"限定特典","price":48},
+  {"no":118,"key":"memo-0","label":"笔记本","title":"夜行电车","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":119,"key":"memo-1","label":"笔记本","title":"伞下协奏","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":120,"key":"memo-2","label":"笔记本","title":"雾都来信","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":121,"key":"memo-3","label":"笔记本","title":"越过零点","c":"memo","scale":1.39,"sign":"音乐与唱片","price":28},
+  {"no":122,"key":"memo-4","label":"笔记本","title":"玉兰来客","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":123,"key":"memo-5","label":"笔记本","title":"金鱼手帖","c":"memo","scale":1.39,"sign":"插画小卡","price":28},
+  {"no":124,"key":"memo-6","label":"笔记本","title":"花间来信","c":"memo","scale":1.39,"sign":"插画小卡","price":28},
+  {"no":125,"key":"memo-7","label":"笔记本","title":"蝶之庭","c":"memo","scale":1.39,"sign":"音乐与唱片","price":28},
+  {"no":126,"key":"memo-8","label":"笔记本","title":"轨道日记","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":127,"key":"memo-9","label":"笔记本","title":"修理小队","c":"memo","scale":1.39,"sign":"插画小卡","price":28},
+  {"no":128,"key":"memo-10","label":"笔记本","title":"星图少年","c":"memo","scale":1.39,"sign":"音乐与唱片","price":28},
+  {"no":129,"key":"memo-11","label":"笔记本","title":"鲸鱼来信","c":"memo","scale":1.39,"sign":"限定特典","price":28},
+  {"no":130,"key":"folder-0","label":"文件夹","title":"交响","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":131,"key":"folder-1","label":"文件夹","title":"林间","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":132,"key":"folder-2","label":"文件夹","title":"雨季","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":133,"key":"folder-3","label":"文件夹","title":"发条","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":134,"key":"folder-4","label":"文件夹","title":"星际","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":135,"key":"folder-5","label":"文件夹","title":"月下","c":"folder","scale":1.07,"sign":"文具手帖","price":25},
+  {"no":136,"key":"card-0","label":"明信片","title":"夜行电车","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":137,"key":"card-1","label":"明信片","title":"伞下协奏","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":138,"key":"card-2","label":"明信片","title":"雾都来信","c":"card","scale":1.66,"sign":"插画小卡","price":12},
+  {"no":139,"key":"card-3","label":"明信片","title":"越过零点","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":140,"key":"card-4","label":"明信片","title":"玉兰来客","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":141,"key":"card-5","label":"明信片","title":"金鱼手帖","c":"card","scale":1.66,"sign":"乐团周边","price":12},
+  {"no":142,"key":"card-6","label":"明信片","title":"花间来信","c":"card","scale":1.66,"sign":"乐团周边","price":12},
+  {"no":143,"key":"card-7","label":"明信片","title":"蝶之庭","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":144,"key":"card-8","label":"明信片","title":"轨道日记","c":"card","scale":1.66,"sign":"插画小卡","price":12},
+  {"no":145,"key":"card-9","label":"明信片","title":"修理小队","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":146,"key":"card-10","label":"明信片","title":"星图少年","c":"card","scale":1.66,"sign":"文具手帖","price":12},
+  {"no":147,"key":"card-11","label":"明信片","title":"鲸鱼来信","c":"card","scale":1.66,"sign":"乐团周边","price":12},
+  {"no":148,"key":"mail-0","label":"明信片组","title":"小海鹦","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":149,"key":"mail-1","label":"明信片组","title":"垂耳兔","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":150,"key":"mail-2","label":"明信片组","title":"荷叶露珠","c":"mail","scale":1.58,"sign":"迷你手办","price":29},
+  {"no":151,"key":"mail-3","label":"明信片组","title":"雨衣熊猫","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":152,"key":"mail-4","label":"明信片组","title":"潜水艇","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":153,"key":"mail-5","label":"明信片组","title":"紫罗兰鼠","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":154,"key":"mail-6","label":"明信片组","title":"围巾海豹","c":"mail","scale":1.58,"sign":"巡游纪念","price":29},
+  {"no":155,"key":"mail-7","label":"明信片组","title":"三花邮差","c":"mail","scale":1.58,"sign":"文具手帖","price":29},
+  {"no":156,"key":"mail-8","label":"明信片组","title":"飞行小鸡","c":"mail","scale":1.58,"sign":"迷你手办","price":29},
+  {"no":157,"key":"tape-0","label":"胶带","title":"小海鹦","c":"tape","scale":1.91,"sign":"城市邮局","price":15},
+  {"no":158,"key":"tape-1","label":"胶带","title":"垂耳兔","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":159,"key":"tape-2","label":"胶带","title":"荷叶露珠","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":160,"key":"tape-3","label":"胶带","title":"雨衣熊猫","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":161,"key":"tape-4","label":"胶带","title":"潜水艇","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":162,"key":"tape-5","label":"胶带","title":"紫罗兰鼠","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":163,"key":"tape-6","label":"胶带","title":"围巾海豹","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":164,"key":"tape-7","label":"胶带","title":"三花邮差","c":"tape","scale":1.91,"sign":"文具手帖","price":15},
+  {"no":165,"key":"tape-8","label":"胶带","title":"飞行小鸡","c":"tape","scale":1.91,"sign":"文具手帖","price":15}
+]</script>
+<script src="catalog-046a7bb6093a8b67.js" integrity="sha256-BGp7tgk6i2fFG+yn+x6rgU3YqMkAJRGgxcUxrrTYJ5Q="></script>
+</body></html>

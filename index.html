@@ -404,7 +404,7 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 #cabKeys{position:fixed;z-index:6;pointer-events:none;left:50%;bottom:clamp(14px,3vh,32px);transform:translateX(-50%);display:flex;gap:clamp(12px,1.6vw,27px);align-items:center;justify-content:center;box-sizing:border-box;padding:12px 23px;color:#f8f6ef;background:rgba(11,24,38,.935);font:500 14px/1.38 system-ui,"Microsoft YaHei",sans-serif;width:max-content;max-width:95vw;box-shadow:0 4px 18px #0515213b;border:1px solid #d9e7f633;border-radius:18px}
 #cabKeys[hidden]{display:none}#cabKeys strong{color:#96eed9;font-weight:600}#cabKeys b{padding-right:18px;border-right:1px solid #9eaeba66;font-weight:680}#cabKeys span{white-space:nowrap;display:inline-flex;align-items:center;gap:7px}#cabKeys kbd{color:#ebf1f6;background:#354558;padding:4px 7px;border:1px solid #a6b5c043;box-shadow:0 1px 0 #b7c6d271;border-radius:6px;font:600 12px/1.2 system-ui}
 @media(max-width:865px){#cabKeys{font-size:12px;gap:11px;padding:10px 14px}#cabKeys b{display:none}#cabKeys strong{width:auto}#cabKeys span{gap:4px}}
-</style><meta name="description" content="从南京东路 340 号出发，逛百联 ZX 的七层商场，走到外滩，乘渡轮去浦东。电脑端第一人称街景。"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="沿街看上海 · 浦江入夜"><meta property="og:description" content="从百联 ZX 逛到黄浦江边。打开电脑浏览器就能走进街景。"><meta property="og:type" content="website"><meta name="referrer" content="no-referrer"><style>#splash:not([hidden]){isolation:isolate;display:block;position:fixed;inset:0;overflow:auto;overscroll-behavior:contain;background:#0d1c28;color:#fff9ee;text-align:left;font:400 1rem/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif}
+</style><meta name="description" content="从南京东路走进百联 ZX，去五楼挑选 166 款原创小物，走到外滩，乘渡轮去浦东。电脑端第一人称街景。"><meta name="robots" content="noindex, nofollow"><meta property="og:title" content="沿街看上海 · 浦江入夜"><meta property="og:description" content="从百联 ZX 逛到黄浦江边。打开电脑浏览器就能走进街景。"><meta property="og:type" content="website"><meta name="referrer" content="no-referrer"><style>#splash:not([hidden]){isolation:isolate;display:block;position:fixed;inset:0;overflow:auto;overscroll-behavior:contain;background:#0d1c28;color:#fff9ee;text-align:left;font:400 1rem/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif}
 #splash .backdrop,#splash .wash{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:63% center;pointer-events:none;z-index:-2}
 #splash .wash{z-index:-1;background:linear-gradient(90deg,#07101ed9,#091323aa 21%,#0b162444 55%,#0b142000 83%),linear-gradient(0deg,#050c19ec 0%,#07112173 19%,transparent 49%,#0001 70%,#050d1caf)}
 #splash [hidden]{display:none!important}
@@ -475,6 +475,102 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 #splash .quickWalk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px}#splash .quickWalk a{min-width:0;display:block;padding:6px}#splash .quickWalk img{width:100%;height:13vw}#splash .quickWalk b{font-size:clamp(.76rem,3.2vw,.92rem)}#splash .quickWalk small{display:none}#splash #arrival button,#splash #actions button{min-width:0;padding:12px 17px;font-size:1rem;gap:5px}#splash #arrival{gap:9px}
 #splash #arrival kbd{display:none}#splash footer{gap:7px}#splash .wash{background:linear-gradient(#07132265,#07132260 27%,#071224c9 68%,#051124f2)}}
 @media(prefers-reduced-motion:reduce){#splash *,#splash button{transition:none!important;animation:none!important}}
+</style><style>
+#touch08{position:absolute;left:50%;bottom:max(12%,calc(var(--b) + 66px));transform:translateX(-50%);font-size:14px;display:flex;align-items:center;gap:12px;min-height:44px;max-width:91vw;padding:6px 18px 6px 9px;background:#142637ed;color:white;border-radius:25px;box-shadow:0 4px 16px #14202c40;white-space:nowrap}
+#touch08[hidden],#retry08[hidden]{display:none!important}#retry08{position:absolute;top:15%;left:50%;transform:translateX(-50%);padding:12px 19px;color:#fff5d7;font-size:14px}#touch08 kbd{background:#ff6445;color:white;border:none;border-radius:100%;display:grid;place-items:center;width:29px;height:29px;font:700 14px system-ui}#action08{color:#f9eacb;border-left:solid 1px #ffffff4d;padding-left:11px;font-size:13px}#stock08{max-width:31vw;text-overflow:ellipsis;overflow:hidden}#touch08:hover{background:#213e53}#hud.holding08 #dot{opacity:0}
+#hud:has(#touch08:not([hidden]))~#toast:not([hidden]),body:not(.popup):has(#touch08:not([hidden])) #toast:not([hidden]){top:calc(var(--p) + 6px);bottom:auto;max-width:calc(100vw - 640px)}
+@media(max-width:1020px){body:not(.popup):has(#touch08:not([hidden])) #toast:not([hidden]){top:calc(var(--p) + 64px);bottom:auto;max-width:80vw}}
+@media(max-width:620px){#touch08{gap:7px;font-size:12px;padding-right:12px}#action08{font-size:11px;padding-left:7px}.holding08 #stock08{display:none}}
+
+#aim09{position:absolute;pointer-events:none;color:#fff9e9;opacity:.94;filter:drop-shadow(0 1px 2px #071d3ae0)}
+#hud:not(.shop09) #aim09,#hud.hands09 #aim09,#hud.holding08 #aim09,#aim09[hidden]{display:none!important}
+#aim09 i{position:absolute;width:clamp(5px,15%,10px);height:clamp(5px,15%,10px);border:0 solid currentColor}
+#aim09 i:first-child{left:-3px;top:-3px;border-top-left-radius:4px;border-width:2px 0 0 2px}
+#aim09 i:nth-child(2){right:-3px;top:-3px;border-top-right-radius:4px;border-width:2px 2px 0 0}
+#aim09 i:nth-child(3){right:-3px;bottom:-3px;border-bottom-right-radius:4px;border-width:0 2px 2px 0}
+#aim09 i:last-child{left:-3px;bottom:-3px;border-bottom-left-radius:4px;border-width:0 0 2px 2px}
+#cash09,#tab09{
+ position:absolute;display:flex;align-items:center;z-index:6;pointer-events:auto;
+ border:1px solid #fff3;border-radius:17px;background:#0c1d2eef;color:#fafcff;
+ box-shadow:0 4px 19px #02132436;backdrop-filter:blur(14px);
+ font-size:14px;line-height:1.35;font-weight:500;font-variant-numeric:tabular-nums;
+ white-space:nowrap;user-select:none;letter-spacing:.015em;padding:6px;gap:4px
+}
+#tab09[hidden],#cash09[hidden]{display:none!important}
+#cash09{left:50%;transform:translateX(-50%);bottom:max(12%,calc(var(--b) + 62px));max-width:96vw}
+#tab09{right:var(--p);top:calc(max(var(--p),var(--t)) + 64px);padding:5px;font-size:13px;border-radius:16px}
+#hud.hands09 #cash09{bottom:max(var(--b),5.2vh)}
+#cash09 button,#tab09 button{
+ background:transparent;display:inline-flex;align-items:center;gap:9px;min-height:38px;border-radius:11px;
+ color:#f9fbff;border:0;cursor:pointer;padding:6px 12px;font:inherit;font-weight:600;
+ transition:background .129s ease,box-shadow .13s ease
+}
+#cash09 kbd,#tab09 kbd{
+ display:inline-grid;place-items:center;min-width:23px;height:23px;padding:0 4px;
+ font:700 13px/1 "Segoe UI",system-ui,sans-serif;color:#f3f8ff;border:1px solid #bdd9fc87;
+ border-radius:6px;box-shadow:0 2px 0 #a1bad339;background:#273a4c88
+}
+#tab09 button{min-height:34px;padding:5px 9px;gap:7px}
+#tab09 svg{width:19px;height:19px;stroke:#f4fbff;stroke-width:1.8;stroke-linecap:round;fill:none;stroke-linejoin:round}
+#cash09 button:hover,#tab09 button:hover{background:#3b5a75}
+#cash09 button:focus-visible,#tab09 button:focus-visible{outline:solid 2px #93eaf1;outline-offset:2px}
+#cash09 .buy09{background:#ff6946;color:#171b27;font-weight:750;padding-right:16px}
+#cash09 .buy09:hover{background:#ff896c}
+#cash09 .buy09 kbd{background:#fff6e8;color:#14233b;border-color:#fff9;box-shadow:0 2px 0 #aa301a52}
+#cash09 .fine09,#tab09 .fine09{color:#c9d9e6;font-size:12px;padding:0 9px}
+#tab09 .walk09{background:#234158;color:#fff8e9}
+#cash09 .good09{display:flex;align-items:center;gap:14px;padding:5px 15px 5px 12px;min-width:0;min-height:35px}
+#cash09 .good09:not(:only-child){border-right:1px solid #ffffff36}
+#cash09 .good09 b{font-size:15px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cash09 .good09 em{font-weight:800;letter-spacing:.025em;color:#ffcc89;font-style:normal}
+#cash09 .ok09{color:#96e8d7;padding:0 11px}
+#hud.shop09 #hint,#hud.shop09 #touch08,#hud.shop09 #hot,#hud.hands09 #dot,#hud.hands09 #mid,#hud.hands09 #foot,#hud.hands09 #pad{display:none!important}
+#hud.hands09 header{opacity:.64}
+body:has(#hud.shop09) #toast:not([hidden]){top:max(var(--p),var(--t));bottom:auto;max-width:calc(100vw - 590px)}
+@media(max-width:1080px){
+ #cash09 .fine09{display:none}#cash09 .buy09+.fine09:last-child{display:block}
+ #hud.holding08 #cash09 .buy09+.fine09:last-child{display:none}
+ #cash09 button{padding:5px 8px;font-size:13px;gap:6px}#cash09 .good09 b{font-size:14px}
+ #cash09 .good09{gap:9px;padding:5px 10px}#tab09{top:calc(var(--p) + 62px)}
+ body:has(#hud.shop09) #toast:not([hidden]){top:23%;max-width:82vw}
+}
+@media(max-width:750px),(max-height:490px){
+ #tab09{top:calc(max(var(--p),var(--t)) + 54px)}
+ #cash09{width:max-content;max-width:96vw;justify-content:center;flex-wrap:wrap;gap:3px;bottom:max(var(--b),13.9vh)}
+ #cash09 button,#tab09 button{padding:4px 7px;font-size:12px;gap:5px;min-height:30px}
+ #cash09 .good09{min-height:30px}#cash09 .good09 b{font-size:13px}
+ #cash09 kbd,#tab09 kbd{font-size:11px;min-width:19px;height:19px}
+ #hud.hands09 #cash09{bottom:2.5vh}
+}
+
+#splash .bookLink{display:inline-flex;align-items:center;min-height:44px;gap:9px;color:#fff9eb;
+ font-size:1rem;letter-spacing:.055em;font-weight:550;margin-left:10px;text-decoration:none;
+ text-shadow:0 1px 8px #0b1621,0 0 18px #091829}
+#splash .bookLink svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round}
+#splash .bookLink:is(:hover,:focus-visible){color:#ffdfab;text-decoration:underline;text-underline-offset:5px}
+#splash .quickWalk a:first-child{border-color:#ffdb9caa}
+#splash .quickWalk a:first-child small{color:#ffdda7}
+#splash a:focus-visible{outline:3px solid #ffe1a8;outline-offset:3px}
+#splash #how{max-height:87dvh;overflow:auto}
+#splash #how dd a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#panel.pc-picker .shop-links{margin-bottom:8px}
+#panel.pc-picker .shop-links+p{margin-bottom:14px}
+#splash.shopping .wash{background:linear-gradient(90deg,#071526ed 0%,#0b1b2cc4 32%,#10203b25 82%),linear-gradient(0deg,#04121ec7,transparent 48%)}
+@media(min-width:771px) and (max-width:1060px){
+ #splash .quickWalk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:8px}
+ #splash .quickWalk a{gap:8px;padding-right:5px;min-width:0}
+ #splash .quickWalk img{width:46px;height:44px}
+ #splash .quickWalk b{font-size:.9rem}#splash .quickWalk small{font-size:.68rem}
+}
+@media(max-width:770px){
+ #splash .quickWalk{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #splash .quickWalk a{display:flex;gap:8px}
+ #splash .quickWalk img{width:clamp(38px,10vw,64px);height:clamp(36px,8vw,54px)}
+ #splash .bookLink{margin:0;font-size:.95rem}
+ #splash .homeCenter{padding:31px 0}
+}
+@media(max-width:550px){#splash .bookLink{flex-basis:100%;min-height:32px}}
+@media(max-width:380px){#splash .quickWalk b{font-size:.72rem;letter-spacing:0}}
 </style></head>
 <body>
 <svg aria-hidden="true" id="symbols" width="0" height="0" style="position:fixed">
@@ -513,6 +609,11 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 </header>
 <div id="dot"></div>
 <div id="track" class="frost" hidden><div><small id="step">跟随导览</small><b id="goal"></b></div><button aria-label="暂停导览" id="pause" data-act="pause">暂停</button><button aria-label="结束导览" data-act="stop"><svg><use href="#x"/></svg></button></div>
+<button id="retry08" hidden type="button" class="frost" role="status">商品显示不完整　·　重新加载</button>
+<div aria-hidden="true" id="aim09" hidden><i></i><i></i><i></i><i></i></div>
+<div role="group" aria-label="随身物品" id="tab09" hidden></div>
+<div role="group" aria-label="试购" aria-live="polite" id="cash09" hidden></div>
+<button id="touch08" hidden type="button" class="frost"><kbd>X</kbd><span id="stock08"></span><span id="action08">拿起看看</span></button>
 <button id="hot" hidden data-act="interact"></button>
 <div id="foot"><button class="frost" data-act="routes"><svg><use href="#go"/></svg>主题漫步</button>
 <span class="frost" id="hint">点击画面后移动鼠标环视　·　W A S D 行走　·　J 百联　·　L 江边　·　E 互动</span></div>
@@ -520,7 +621,7 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 <button class="frost" id="mid" data-act="center" aria-label="平视"><svg><use href="#target"/></svg></button>
 </div>
 <div id="splash">
-<img class="backdrop" src="front.webp" decoding="async" alt="" fetchpriority="high">
+<img class="backdrop" decoding="async" alt="" fetchpriority="high">
 <div class="wash"></div>
 <div class="sceneHome">
 <header class="byline"><div class="stamp"><span>沪</span>浦江入夜</div><div class="byChoice"><label for="firstTier">画质</label><select id="firstTier" aria-label="画质"><option value="auto">自动</option><option value="eco">省电</option><option value="light">均衡</option><option value="full">精细</option><option value="ultra">超清</option></select><button id="tips" type="button">怎么玩</button></div></header>
@@ -532,13 +633,14 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 <div id="arrival">
 <button aria-keyshortcuts="Enter" id="entryStart" class="prime" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4 L20 12 L6 20Z"/></svg>开始漫游</button>
 <button aria-keyshortcuts="J" id="entryPick" type="button">选个起点<kbd>J</kbd></button>
+<a class="bookLink" href="shop/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5Q16 3 12 6v14M5 9h4m6 0h4"/></svg>五楼选品册</a>
 </div>
 <div id="load" hidden role="status"><i><u id="bar"></u></i><div class="loading-copy"><span id="status">正在走近街口</span><span id="loadBytes"></span></div></div>
 <div id="actions" hidden><button id="enter" data-act="enter" class="prime" type="button">进入街景</button><button data-act="guide" type="button">选个起点</button></div>
 <p id="key"></p><a id="stillWalk" hidden href="./">回到首页</a>
 </main>
 <div class="lowTide">
-<nav class="quickWalk" aria-label="直达"><a href="?machine=claw8"><img src="crane.webp" alt=""><span><b>信使抓机</b><small>百联 ZX · B1</small></span></a><a href="?machine=beat4"><img src="beats.webp" alt=""><span><b>节拍机</b><small>百联 ZX · B1</small></span></a><a href="?river=gold"><img src="river.webp" alt=""><span><b>隔江看钟楼</b><small>浦东滨江</small></span></a></nav>
+<nav class="quickWalk" aria-label="直达"><a href="?at=endcap"><img data-cover="shop/shelf.webp" alt="" decoding="async" fetchpriority="low"><span><b>五楼试购</b><small>百联 ZX · 5F</small></span></a><a href="?machine=claw8"><img src="crane.webp" alt=""><span><b>信使抓机</b><small>百联 ZX · B1</small></span></a><a href="?machine=beat4"><img src="beats.webp" alt=""><span><b>节拍机</b><small>百联 ZX · B1</small></span></a><a href="?river=gold"><img src="river.webp" alt=""><span><b>隔江看钟楼</b><small>浦东滨江</small></span></a></nav>
 <footer><span>地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></span><span class="links"><button id="shareGame" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 14.5 5-5M7 11l-2 2a4.95 4.95 0 1 0 7 7l2-2M10 6l2-2a4.95 4.95 0 0 1 7 7l-2 2"/></svg><span role="status">复制试玩链接</span></button><a href="credits.html" target="_blank" rel="noopener">制作与署名</a></span></footer>
 </div>
 </div>
@@ -547,6 +649,8 @@ input[type=range]{appearance:auto;accent-color:var(--seagreen);width:min(45%,200
 <p>建议用电脑浏览器，打开硬件加速。画面不流畅时按 O，先减少路人，再试均衡或省电画质。</p>
 <dl><dt>行走</dt><dd>W A S D 移动，Shift 快走，滚轮变焦。点击后移动鼠标环视，Esc 释放。</dd>
 <dt>探店</dt><dd>J 选百联起点，E 互动。走上自动扶梯后可松开前进键。西侧楼梯通往 B1 机厅。</dd>
+<dt>选购</dt><dd>在 J 菜单选五楼特展，或从<a href="shop/">选品册</a>出发。X 拿起或放回，E 入篮，Q 整理。最多四件。</dd>
+<dt>结账</dt><dd>回车走到 02 号机。扫码后按 E 确认，再按 E 提袋。I 看小票，P 保存。试购不扣款。</dd>
 <dt>抓机</dt><dd>E 就位，W A S D 移爪，Shift 微调，空格落爪。再按 E 离开。</dd>
 <dt>节拍</dt><dd>E 就位，空格开局，按 D、K 演奏。开局前按 Tab 可换四键，V 开关机台声音。</dd>
 <dt>取景</dt><dd>L 选江岸，R 选路线，N 换大屏画面。H 隐藏或显示界面。</dd></dl>
@@ -590,6 +694,22 @@ version 0.8.2
 ;(()=>{
  const $=id=>document.getElementById(id),query=new URLSearchParams(location.search)
  const enter=$('entryStart'),choose=$('entryPick'),box=$('arrival'),quality=$('firstTier')
+// 直接分享的入口只请求所在区域的封面。首页保留全部捷径。
+ const landing=$('splash')
+ const market=/^(endcap|register|mailroom|goods|score|boxed|volumes|station|mill|pins5|paper5|stock-[a-z]+-\d+|counter-[a-zA-Z0-9-]+)$/.test(query.get('at')||'')
+ const quick=landing.querySelector('img[data-cover]')
+ function showShelfLink(){if(!quick.hasAttribute('src'))quick.src=quick.dataset.cover}
+ if(market){
+  landing.classList.add('shopping')
+  landing.querySelector('h1').textContent='五楼试购'
+  landing.querySelector('.chapter').textContent='百联 ZX　 /　 5F'
+  landing.querySelector('.startLine').textContent='X 拿起，E 入篮，回车去收银台。试购不扣款。'
+  $('hint').textContent='X 拿起　·　E 入篮　·　Q 整理　·　回车去收银台'
+ }
+ landing.querySelector('.backdrop').src=market?quick.dataset.cover:'front.webp'
+ if(market||!['front','river','machine','at'].some(k=>query.has(k)))showShelfLink()
+ new MutationObserver(()=>{if(landing.classList.contains('interrupted'))showShelfLink()})
+  .observe(landing,{attributes:true,attributeFilter:['class']})
  if(query.has('machine'))$('hint').textContent='按 E 操作机台　·　V 声音　·　E 离开'
  if(query.has('river'))$('hint').textContent='点击后移动鼠标环视　·　W A S D 行走　·　L 江边　·　Y 对照光影'
  const label={eco:'省电',light:'均衡',full:'精细',ultra:'超清',auto:'自动'}
@@ -599,11 +719,12 @@ version 0.8.2
  chosen=query.get('speed')||chosen
  if(!Object.hasOwn(label,chosen))chosen='auto'
  quality.value=chosen
- const code="walk-e414178ea189a115.js",book="districts-8408ae53b8b07bb8.js"
+ const code="game/walk-7eeaa7b1919f4f26.js",book="game/districts-eb119c75df631cc4.js"
  let launched=false
  function retry(msg,hint){
   const page=$('splash')
   page.hidden=false
+  showShelfLink()
   if(page.querySelector('img')&&!page.querySelector('img').getAttribute('src'))page.querySelector('img').src='front.webp'
   $('actions').hidden=true;box.hidden=true;$('veil').hidden=true;$('hud').hidden=true
   $('crossing').hidden=true
@@ -616,9 +737,15 @@ version 0.8.2
   }
  }
  function notHere(){retry('暂时读不到街景',location.protocol==='file:'?'请用分享链接打开电脑版。':'请检查连接后重试。')}
+ const counter="shop/checkout-604bbc053b8171b4.js",network="game/stream-5e4bc45ecc8d806d.js"
  const script=(url,ok)=>{
   const t=document.createElement('script');t.src=url;t.async=true
-  t.integrity='sha256-'+(url===book?'hAiuU7iwe7iMInUPRt3dMrWafJU8aoC+CIJikPqXP0c=':'5BQXjqGJoRXBOUJq3fyocGmAMNhl1vtcq973bZDI8jc=')
+  t.integrity={
+   "game/walk-7eeaa7b1919f4f26.js": "sha256-fuqnsZGfTyaYC/oc+0oJ37BCKMati1Rhwn6JApBH7K0=",
+   "game/districts-eb119c75df631cc4.js": "sha256-6xGcdd9jHMSKxvJz2OSqm4OjaqbGJBCC5x4BP2PB63E=",
+   "shop/checkout-604bbc053b8171b4.js": "sha256-YEu8BTuBcbTk2noM+8JravEBIeYtbt4ERbuLFG3D4qY=",
+   "game/stream-5e4bc45ecc8d806d.js": "sha256-XkvEXsyNgG2hy7J6037N2YaKBB5tMtP0qYm9AkVrfQ4="
+}[url]
   t.onerror=notHere;t.onload=ok;document.head.appendChild(t)
  }
  function start(act){
@@ -640,9 +767,17 @@ version 0.8.2
   },{once:true})
   const preload=document.createElement('link')
   preload.rel='preload';preload.as='script';preload.href=code
-  preload.integrity='sha256-5BQXjqGJoRXBOUJq3fyocGmAMNhl1vtcq973bZDI8jc='
+  preload.integrity='sha256-fuqnsZGfTyaYC/oc+0oJ37BCKMati1Rhwn6JApBH7K0='
   document.head.appendChild(preload)
-  script(book,()=>{if(window.PJBooks)script(code,()=>{});else notHere()})
+  let ready=0
+  function attach(){
+   if(++ready!==3)return
+   if(!window.PJBooks?.shop||!window.PJMarket?.shopping||!window.PJMarket?.shopFloor||!window.PJNetwork)return notHere()
+   script(code,()=>{})
+  }
+  script(book,attach)
+  script(counter,attach)
+  script(network,attach)
  }
  quality.onchange=()=>{
   try{if(quality.value==='auto')localStorage.removeItem(stored);else localStorage.setItem(stored,quality.value)}catch{}
@@ -652,7 +787,7 @@ version 0.8.2
   if(e.key==='Enter'||e.code==='KeyJ'){e.preventDefault();start(e.key==='Enter'?'enter':'guide')}
  })
  enter.onclick=()=>start('enter');choose.onclick=()=>start('guide')
- if((query.has('machine')||query.has('river')||query.has('front'))&&!query.has('proof')&&!query.has('prepare'))start('enter')
+ if((query.has('machine')||query.has('river')||query.has('front')||query.has('at'))&&!query.has('proof')&&!query.has('prepare'))start('enter')
  else if(query.has('machine')||query.has('river')||query.has('front')||query.has('bill')||query.has('prepare')||query.has('shot')||query.has('study')||query.has('at')||query.has('lens')||query.has('card'))start('')
 })()
 </script><script>(()=>{
